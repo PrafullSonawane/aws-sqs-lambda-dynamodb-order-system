@@ -1,0 +1,7 @@
+{
+
+"OrderID": "ORD123",
+"CustomerName": "Alice",
+"Amount": 250
+
+}
